@@ -98,3 +98,17 @@ Registering single employee schedule for the selected date and shift
 **Sample response**
 
 {"status":"ok","data":{"employees":[{"id":2,"name":"Marina","preferred_shift":1},{"id":3,"name":"Mark","preferred_shift":1},{"id":5,"name":"Sybill","preferred_shift":1}]}
+
+### Un-Schedule employee
+
+**Call**
+
+http://{server}/api/un_schedule_employee/{date}/{shift}/{employee_id}  
+
+**Purpose**
+
+Un-Registering single employee schedule for the selected date and shift
+
+**Sample response**
+
+{"status":"ok","data":[]}
